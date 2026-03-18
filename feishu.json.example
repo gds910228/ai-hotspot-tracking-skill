@@ -1,0 +1,5 @@
+{
+  "appId": "your_feishu_app_id_here",
+  "appSecret": "your_feishu_app_secret_here",
+  "groupId": "your_feishu_group_chat_id_here"
+}
