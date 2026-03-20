@@ -1,0 +1,26 @@
+{
+  "name": "daily-tech-trends",
+  "version": "2.0.0",
+  "description": "Automatically scan 8+ tech news sources to capture daily trending topics",
+  "main": "scripts/scan_trends_mcp.ts",
+  "scripts": {
+    "scan": "npx tsx scripts/scan_trends_mcp.ts",
+    "scan:ai": "npx tsx scripts/scan_trends_mcp.ts --theme AI",
+    "scan:tech": "npx tsx scripts/scan_trends_mcp.ts --theme Tech",
+    "scan:startup": "npx tsx scripts/scan_trends_mcp.ts --theme Startup",
+    "test": "npx tsx scripts/scan_trends_mcp.ts --dry-run",
+    "scan:old": "npx tsx scripts/scan_trends_full.ts"
+  },
+  "keywords": [
+    "news",
+    "trends",
+    "hacker-news",
+    "github-trending",
+    "tech-news",
+    "automation"
+  ],
+  "author": "Kevin + Claude",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

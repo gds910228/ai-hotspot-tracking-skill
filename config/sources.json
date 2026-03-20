@@ -1,0 +1,118 @@
+{
+  "sources": [
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "selector": ".titleline > a",
+      "metaSelector": ".subtext",
+      "limit": 10,
+      "enabled": true,
+      "language": "en"
+    },
+    {
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "selector": "h2.h3.lh-condensed a",
+      "metaSelector": "span.d-inline-block.float-sm-right",
+      "limit": 10,
+      "enabled": true,
+      "language": "en"
+    },
+    {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/",
+      "selector": "a[href^=\"/posts/\"]",
+      "limit": 10,
+      "enabled": true,
+      "language": "en"
+    },
+    {
+      "name": "36氪",
+      "url": "https://36kr.com/",
+      "selector": ".article-item-title a",
+      "limit": 10,
+      "enabled": true,
+      "language": "zh"
+    },
+    {
+      "name": "Reddit r/technology",
+      "url": "https://www.reddit.com/r/technology/",
+      "selector": "a[data-click-id=\"body\"]",
+      "limit": 10,
+      "enabled": true,
+      "language": "en"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/",
+      "selector": ".post-block__title__link",
+      "limit": 10,
+      "enabled": true,
+      "language": "en"
+    },
+    {
+      "name": "少数派",
+      "url": "https://sspai.com/",
+      "selector": ".item-title a",
+      "limit": 10,
+      "enabled": true,
+      "language": "zh"
+    },
+    {
+      "name": "V2EX",
+      "url": "https://www.v2ex.com/?tab=tech",
+      "selector": ".item_title a",
+      "limit": 10,
+      "enabled": true,
+      "language": "zh"
+    }
+  ],
+  "themes": {
+    "AI": [
+      "ai", "artificial intelligence", "machine learning", "deep learning",
+      "llm", "gpt", "claude", "openai", "anthropic", "chatgpt",
+      "neural network", "transformer", "diffusion", "stable diffusion",
+      "人工智能", "机器学习", "深度学习", "大模型", "语言模型"
+    ],
+    "Tech": [
+      "tech", "technology", "software", "hardware", "computer",
+      "programming", "coding", "development", "engineering",
+      "科技", "技术", "软件", "硬件", "编程", "开发"
+    ],
+    "Startup": [
+      "startup", "funding", "vc", "venture capital", "entrepreneur",
+      "founder", "investment", "raise", "series a", "series b",
+      "创业", "融资", "投资", "风投", "创始人"
+    ],
+    "Dev Tools": [
+      "developer", "tool", "framework", "library", "api", "sdk",
+      "ide", "editor", "vscode", "github", "git",
+      "开发工具", "框架", "库", "编辑器"
+    ],
+    "Web3": [
+      "blockchain", "crypto", "bitcoin", "ethereum", "web3",
+      "nft", "defi", "dao", "smart contract",
+      "区块链", "加密货币", "比特币", "以太坊"
+    ]
+  },
+  "obsidian": {
+    "savePath": "D:\\WorkProjects\\AI\\GLMAutoclaw\\DailyTechTrends",
+    "fileNameFormat": "YYYY-MM-DD_科技热点.md",
+    "includeScreenshots": false,
+    "screenshotPath": "tmp"
+  },
+  "scanning": {
+    "parallelRequests": 4,
+    "requestDelay": 1000,
+    "timeout": 30000,
+    "retryAttempts": 3,
+    "retryDelay": 2000
+  },
+  "analysis": {
+    "minHotness": 10,
+    "maxItemsPerSource": 10,
+    "topItemsInReport": 10,
+    "enableAISummary": true,
+    "summaryLength": "short"
+  }
+}

@@ -1,0 +1,7 @@
+# 飞书配置
+# 获取App ID和Secret: https://open.feishu.cn/app
+{
+  "appId": "YOUR_FEISHU_APP_ID",
+  "appSecret": "YOUR_FEISHU_APP_SECRET",
+  "groupId": "YOUR_GROUP_CHAT_ID"
+}

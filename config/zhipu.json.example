@@ -1,0 +1,5 @@
+# 智谱API配置
+# 获取API Key: https://open.bigmodel.cn/
+{
+  "api_key": "YOUR_ZHIPU_API_KEY_HERE"
+}
